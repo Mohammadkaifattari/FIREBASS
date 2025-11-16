@@ -659,24 +659,27 @@
 
     <!-- Main Container -->
     <div class="container">
+         
         <!-- Left Sidebar -->
         <aside class="sidebar-left" style="bottom: -100vh;">
             <div class="user-profile">
+                
                 <div class="user-avatar" id="user-logo"></div>
                 <div  id="user-name"></div>
             </div>
             <nav class="sidebar-nav">
                 <div class="nav-item active">
+                    <a href="dashboard.html">
                     <span class="nav-icon-small">🏠</span>
-                    <span>Home</span>
+                    <span>Home</span></a>
                 </div>
                 <div class="nav-item">
                     <span class="nav-icon-small">🤖</span>
                     <span>Meta AI</span>
                 </div>
                 <div class="nav-item">
-                    <span class="nav-icon-small" onclick="friendsshow()">👥</span>
-                    <span>Friends</span>
+                   <a > <span class="nav-icon-small">👥</span>
+                    <span>Friends</span></a>
                 </div>
                 <div class="nav-item">
                     <span class="nav-icon-small">📸</span>
@@ -708,71 +711,7 @@
                 </div>
             </nav>
         </aside>
-
-        <!-- Main Feed -->
-        <main class="feed">
-            <!-- Post Composer -->
-            <div class="post-composer">
-                <div class="composer-header">
-                
-                    <input type="text" class="composer-input" placeholder="What's on your mind, John?">
-                </div>
-                <div class="composer-actions">
-                    <button class="action-btn">
-                        <span>🎥</span>
-                        <span>Live video</span>
-                    </button>
-                    <button class="action-btn">
-                        <span>🖼️</span>
-                        <span>Photo/video</span>
-                    </button>
-                    <button class="action-btn">
-                        <span>😊</span>
-                        <span>Feeling/activity</span>
-                    </button>
-                </div>
-            </div>
-
-            <!-- Stories -->
-            <div class="stories">
-                <div class="story">
-                    <div class="story-avatar" id="user-logo"></div>
-                    <div class="story-name">Your Story</div>
-                </div>
-                <div class="story">
-                    <div class="story-avatar">AB</div>
-                    <div class="story-name">Alice Brown</div>
-                </div>
-                <div class="story">
-                    <div class="story-avatar">CM</div>
-                    <div class="story-name">Charlie Miller</div>
-                </div>
-                <div class="story">
-                    <div class="story-avatar">SD</div>
-                    <div class="story-name">Sarah Davis</div>
-                </div>
-            </div>
-
-            <!-- Post 1 -->
-            <div class="container1">
-      <div class="post">
-        <!-- POST HEADER -->
-        <div class="post__header header">
-          <!-- Header left -->
-          <div class="header__left">
-            <a href="#"
-              ><img src="./images/author-pic.jpg" class="post__author-pic"
-            /></a>
-            
-            <div class="post__author author">
-              <span class="author__name"><a href="#"> <div class="user-avatar" id="user-logo"></div>
-                <div class="user-name" id="currentUserName"></div></span>
-              <i class="author__verified"></i>
-            </div>
-            <span class="post__date"><a href="#">October 13, 2020</a></span>
-            <span class="post__date-privacy-separator">&nbsp;·</span>
-            <i class="post__privacy"></i>
-          </div>
+ <div id="users"></div>
           <!-- Header right -->
           <div class="header__right">
             <div class="post__options options">
@@ -780,89 +719,8 @@
             </div>
           </div>
         </div>
-        <!-- POST CONTENT -->
-        <div class="post__content content">
-          <p class="content__paragraph"> hi i am here
-          
-          </p>
-          
-        </div>
-        <!-- POST FOOTER -->
-        <div class="post__footer footer">
-          <!-- Reactions -->
-          <div class="footer__reactions reactions">
-            <div class="reactions__emojis emojis">
-              <img src="images/like.svg" class="emojis__like" />
-              <img src="images/haha.svg" class="emojis__haha" />
-              <img src="images/love.svg" class="emojis__love" />
-              <span class="emojis__count"><a href="#"></a></span>
-            </div>
-            <div class="reactions__comments-shares comment-shares">
-              <span class="comment-shares__comments"
-                ><a href="#"> Comments</a></span
-              >
-              <span class="comment-shares__shares"
-                ><a href="#"> Shares</a></span
-              >
-            </div>
-          </div>
-          <!-- Buttons -->
-          <div class="footer__buttons buttons">
-            <span class="buttons__like like"
-              ><i class="like__icon"></i>Like</span
-            >
-            <span class="buttons__comment comment"
-              ><i class="comment__icon"></i>Comment</span
-            >
-            <span class="buttons__share share"
-              ><i class="share__icon"></i>Share</span
-            >
-          </div></div>
-<!--  -->
-        </main>
-
-        <!-- Right Sidebar -->
-        <aside class="sidebar-right">
-            <!-- Sponsored Section -->
-            <div class="sidebar-section">
-                <div class="section-title">Sponsored</div>
-                <div class="ad-card">Ad Space 1</div>
-                <div class="ad-card">Ad Space 2</div>
-            </div>
-
-            <!-- Group Chats Section -->
-            <div class="sidebar-section">
-                <div class="section-title">Group Chats</div>
-                <button class="create-btn">+ Create group chat</button>
-                <div class="group-chat-item">
-                    <div class="avatar-small">GC</div>
-                    <div class="item-name">Dev Team</div>
-                </div>
-                <div class="group-chat-item">
-                    <div class="avatar-small">FC</div>
-                    <div class="item-name">Friends Circle</div>
-                </div>
-            </div>
-
-            <!-- Contacts Section -->
-            <div class="sidebar-section">
-                <div class="section-title">Contacts</div>
-                <div class="contact-item">
-                    <div class="avatar-small">EM</div>
-                    <div class="item-name">Emma Wilson</div>
-                </div>
-                <div class="contact-item">
-                    <div class="avatar-small">LJ</div>
-                    <div class="item-name">Liam Johnson</div>
-                </div>
-                <div class="contact-item">
-                    <div class="avatar-small">OT</div>
-                    <div class="item-name">Olivia Taylor</div>
-                </div>
-            </div>
-        </aside>
-    </div>
+       
    <script type="module" src="config.js"></script>
-<script type="module" src="dashboard.js"></script>
+<script type="module" src="friends.js"></script>
 </body>
 </html>

@@ -54,7 +54,7 @@ async function getUsers(currentUserId) {
 
 window.handleAddFriend = async (friendId, currentUserId) => {
     console.log(currentUserId, friendId)
-    // Add a new document in collection "cities"
+    
     const cityRef = doc(db, 'users', friendId);
     setDoc(cityRef, { friendRequest: arrayUnion(currentUserId) }, { merge: true });
 }
@@ -65,10 +65,10 @@ window.logOut = () => {
     signOut(auth).then(() => {
         console.log("log out ho chuka he")
         window.location.href = "./login.html"
-        // Sign-out successful.
+       
     }).catch((error) => {
         console.log(error, "error agaya he ")
-        // An error happened.
+        
     });
 }
 
